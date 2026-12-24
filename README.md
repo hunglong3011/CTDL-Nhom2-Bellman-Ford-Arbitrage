@@ -20,6 +20,7 @@ Nhóm 2, mã học phần 26C1INF50900703. Giảng viên: TS. Huỳnh Văn Đứ
 | File | Nội dung |
 | :---- | :---- |
 | `SourceCode_Nhom2.ipynb` | Toàn bộ source code, kèm kết quả chạy |
+| `Essay_Nhom2.pdf` | Báo cáo đồ án |
 | `Slide_Nhom2.pdf` | Slide thuyết trình (17 trang) |
 | `Script_Nhom2.docx` | Script thuyết trình |
 | `requirements.txt` | Thư viện cần cài khi chạy trên máy |
